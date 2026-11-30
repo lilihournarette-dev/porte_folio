@@ -7,13 +7,16 @@
   <title>Lili Hournarette – Engineering student portfolio</title>
   <meta name="description" content="Portfolio of Lili Hournarette, engineering student in Fluid Mechanics, Energy and Environment at ENSEEIHT (Toulouse).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Prata&family=Questrial&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
   <style>
     /* ===== Le CSS : il décrit l'apparence (couleurs, tailles, positions) ===== */
-    :root { --navy:#3b5a86; --ink:#1d1d1f; --grey:#f1f1f1; --line:#c9c9c9; }
+    :root {
+      /* Les 3 polices du site : change le nom ici pour changer partout */
+      --font-titre:"Prata", serif; --font-texte:"Questrial", Arial, sans-serif; --font-gras:"Open Sans", Arial, sans-serif;
+      --navy:#385c85; --ink:#1d1d1f; --grey:#f1f1f1; --line:#c9c9c9; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
-    body { margin:0; font-family:Inter, Arial, sans-serif; color:var(--ink); line-height:1.65; background:#fff; }
+    body { margin:0; font-family:var(--font-texte); color:var(--ink); line-height:1.65; background:#fff; }
     img { max-width:100%; display:block; border-radius:4px; }
     a { color:var(--navy); }
 
@@ -23,15 +26,15 @@
     nav a:hover { background:#fff; color:var(--navy); }
 
     /* En-tête avec la photo des montagnes */
-    header { position:relative; height:340px; background:url("images/hero.jpg") center/cover; display:flex; align-items:center; justify-content:center; }
-    header h1 { font-family:Italiana, serif; font-size:clamp(2.6rem,7vw,5rem); margin:0; color:#111; text-shadow:0 1px 12px rgba(255,255,255,.6); }
+    header { position:relative; height:340px; background:url("hero.jpg") center/cover; display:flex; align-items:center; justify-content:center; }
+    header h1 { font-family:var(--font-titre); font-weight:400; font-size:clamp(2.6rem,7vw,5rem); margin:0; color:#111; text-shadow:0 1px 12px rgba(255,255,255,.6); }
 
     section { padding:4rem 1.5rem; }
     section:nth-of-type(odd) { background:var(--grey); }
     .wrap { max-width:1080px; margin:0 auto; }
-    h2 { font-family:Italiana, serif; font-weight:400; font-size:2.6rem; text-transform:uppercase; margin:0 0 1rem; border-bottom:1px solid var(--line); padding-bottom:.6rem; }
-    h3 { text-transform:uppercase; font-size:1.05rem; letter-spacing:.03em; margin:2.2rem 0 .8rem; }
-    h4 { margin:.2rem 0; font-size:1rem; }
+    h2 { font-family:var(--font-texte); font-weight:400; font-size:2.6rem; text-transform:uppercase; margin:0 0 1rem; border-bottom:1px solid var(--line); padding-bottom:.6rem; }
+    h3 { font-family:var(--font-gras); text-transform:uppercase; font-size:1.05rem; letter-spacing:.03em; margin:2.2rem 0 .8rem; }
+    h4 { font-family:var(--font-gras); margin:.2rem 0; font-size:1rem; }
     .muted { color:#666; font-size:.9rem; }
 
     /* Grilles : mettent texte et images côte à côte, et les empilent sur téléphone */
@@ -43,7 +46,7 @@
     @media (max-width:760px) { .row, .row.reverse { grid-template-columns:1fr; } }
 
     .buttons { display:flex; gap:1rem; justify-content:center; margin-top:1.5rem; }
-    .btn { background:var(--navy); color:#fff; font-weight:700; text-transform:uppercase; text-decoration:none; padding:.5rem 1.6rem; border-radius:999px; }
+    .btn { font-family:var(--font-gras); background:var(--navy); color:#fff; font-weight:700; text-transform:uppercase; text-decoration:none; padding:.5rem 1.6rem; border-radius:999px; }
     .btn:hover { opacity:.85; }
     .logo { background:#fff; padding:1rem; }
     .quote { font-style:italic; font-size:1.1rem; margin-top:2rem; }
@@ -82,8 +85,8 @@
     <div class="wrap">
       <div class="row">
         <div class="stack">
-          <img src="images/lili1.jpg" alt="Portrait of Lili Hournarette">
-          <img src="images/lili2.jpg" alt="Lili working at her desk">
+          <img src="lili1.jpg" alt="Portrait of Lili Hournarette">
+          <img src="lili2.jpg" alt="Lili working at her desk">
         </div>
         <div>
           <p>I am Lili. After obtaining a degree in Physics at the University of Toulouse Paul Sabatier, I am now studying in the Fluid Mechanics department at ENSEEIHT, an engineering school located in Toulouse. As I have always been passionate about physics and new technologies, I chose ENSEEIHT for the excellence of the program, with the aim of working in the energy engineering sector.</p>
@@ -94,7 +97,7 @@
         </div>
       </div>
       <h3>Discover my profile</h3>
-      <img src="images/lili3.jpg" alt="Lili presenting her profile">
+      <img src="lili3.jpg" alt="Lili presenting her profile">
       <p class="quote">The purpose of this portfolio is to present my background, skills, and thought process in developing my engineering project. It allows me to highlight my experiences, motivations, and the coherence of my professional goals.</p>
     </div>
   </section>
@@ -104,7 +107,7 @@
     <div class="wrap">
       <h2>Engineering course</h2>
       <h3>ENSEEIHT</h3>
-      <img class="logo" src="images/enseeiht.jpg" alt="INP ENSEEIHT logo" style="max-width:560px;margin:0 auto">
+      <img class="logo" src="enseeiht.jpg" alt="INP ENSEEIHT logo" style="max-width:560px;margin:0 auto">
       <p>The MF2E program (Fluid Mechanics, Energy and Environment) at ENSEEIHT provides in the first semester solid foundations in fluid mechanics, thermodynamics, heat transfers, elasticity, and applied probabilities. It emphasizes modeling and simulation of energetic and environmental systems, preparing engineers who can find sustainable solutions for the energy transition.</p>
       <p>As I am currently in my first year, this overview will evolve as I progress through the program and choose specializations next year.</p>
 
@@ -113,7 +116,7 @@
           <h3>Paul Sabatier University</h3>
           <p>Before joining ENSEEIHT I completed a Bachelor's degree in Physics, which provided me with strong knowledge in fundamental physics. I was particularly interested in quantum mechanics, relativity, and statistical physics. Being located close to laboratories like Laplace and Fermi allowed me to regularly discuss physics questions with my professors and observe how researchers conduct their experiments, which deepened my understanding and accentuated my interest in hands-on scientific work.</p>
         </div>
-        <img class="logo" src="images/ups.jpg" alt="Université Toulouse III Paul Sabatier logo">
+        <img class="logo" src="ups.jpg" alt="Université Toulouse III Paul Sabatier logo">
       </div>
 
       <h2 style="margin-top:3rem">Projects</h2>
@@ -124,10 +127,10 @@
           <p>The project consisted of a first part on standard methods, which provide accurate results in simple cases such as the harmonic oscillator, and a second part dedicated to approximation techniques for more complex systems (such as three-body problems), including the variational method, DFT, and perturbation theory. As part of this second section, we had the opportunity to analyze the work of the THEO research group at the FERMI Laboratory in Toulouse, focused on Quantum Monte Carlo methods.</p>
         </div>
         <div class="gallery" style="grid-template-columns:1fr 1fr">
-          <img src="images/fermi.jpg" alt="FERMI laboratory logo" style="object-fit:contain;background:#fff">
-          <img src="images/lab.jpg" alt="Laboratory equipment">
-          <img src="images/hydrogen.jpg" alt="Hydrogen wave functions">
-          <img src="images/blackboard.jpg" alt="Lili solving equations on a blackboard">
+          <img src="fermi.jpg" alt="FERMI laboratory logo" style="object-fit:contain;background:#fff">
+          <img src="lab.jpg" alt="Laboratory equipment">
+          <img src="hydrogen.jpg" alt="Hydrogen wave functions">
+          <img src="blackboard.jpg" alt="Lili solving equations on a blackboard">
         </div>
       </div>
     </div>
@@ -139,11 +142,11 @@
       <h2>Career</h2>
       <h3>Internships</h3>
       <div class="row">
-        <img class="logo" src="images/atesyn.jpg" alt="ATESYN logo">
+        <img class="logo" src="atesyn.jpg" alt="ATESYN logo">
         <p>During an internship at this environmental engineering company based in Ariège, I had the opportunity to follow ongoing projects on fish passes, land redevelopment projects following the installation of electrical pylons, and to visit a methanization plant, which produces gas from the decomposition of organic waste. This first contact with the professional world allowed me to observe the importance of teamwork, which is essential for the successful completion of projects.</p>
       </div>
       <div class="row">
-        <img src="images/archi.jpg" alt="Architecture drawings and material samples">
+        <img src="archi.jpg" alt="Architecture drawings and material samples">
         <p>During my internship with an independent architect, I had the opportunity to see how architects collaborate with engineers on projects. This experience helped me understand the importance of interdisciplinary teamwork, which is essential for a future engineer. It also allowed me to realize that architecture was not the career path I wanted to pursue.</p>
       </div>
       <p>Since the beginning of the school year, I have taken part in several events organized by the school to find my first-year internship. This internship, lasting at least six weeks, is an opportunity to discover certain aspects of the engineering sector and to deepen my knowledge of the professional environment. Considering becoming an engineer in the energy sector, I am looking for an experience that will allow me to discover how a company works and its organization.</p>
@@ -152,7 +155,7 @@
 
       <h3>Summer jobs</h3>
       <div class="row">
-        <img src="images/tantejeane.jpg" alt="Tante Jeane restaurant in Hossegor">
+        <img src="tantejeane.jpg" alt="Tante Jeane restaurant in Hossegor">
         <div>
           <h4>Waitress – Tante Jeane, Hossegor</h4>
           <p class="muted">Summer 2025</p>
@@ -160,7 +163,7 @@
         </div>
       </div>
       <div class="row">
-        <img src="images/chalet.jpg" alt="Le Chalet des Pisteurs in La Mongie">
+        <img src="chalet.jpg" alt="Le Chalet des Pisteurs in La Mongie">
         <div>
           <h4>Community manager – Le Chalet des Pisteurs, La Mongie</h4>
           <p>I managed its website and online promotion. This experience helped me develop digital communication and marketing skills, creativity in content creation and visual design, and organizational skills and autonomy in managing online campaigns.</p>
@@ -178,10 +181,10 @@
           <h3>Volunteer trip – Chile · 2026</h3>
           <p>As part of my international experience, I plan to take part in a solidarity trip to Chile at the end of this year with a group of nine ENSEEIHT students. We are currently looking for an association to work with, and it will probably be in a small village at a local school. We hope to organize art workshops, painting activities, and maybe help with homework.</p>
         </div>
-        <img src="images/chile.jpg" alt="Mountains and lake in Chile">
+        <img src="chile.jpg" alt="Mountains and lake in Chile">
       </div>
       <div class="row">
-        <img src="images/uppsala.jpg" alt="Uppsala University building">
+        <img src="uppsala.jpg" alt="Uppsala University building">
         <div>
           <h3>Uppsala University, Sweden · 2027</h3>
           <p>As part of the ENSEEIHT engineering program, we are also required to complete a six-month university exchange. I intend to undertake this exchange during semester 8 and would like to go to Uppsala University in Sweden, as there is an agreement with ENSEEIHT. The course on quantum mechanics is the one that interests me the most at this university. I already studied this subject during my physics degree, and it quickly became one of my favorites; the classes I took last year really sparked my curiosity. However, this is not my only option, since a similar quantum mechanics course is also offered at one of our partner universities in Norway.</p>
@@ -190,10 +193,10 @@
       <h3>European section exchange trip – Ireland · 2022</h3>
       <p>As part of the European section of my high school, I took part in a one-week exchange trip to Ireland and the United Kingdom, staying with an Irish host family to discover new cultures and improve my English. This unforgettable experience allowed me to meet new people and broaden my view of Europe. At Stonehenge, I was impressed by the size and mystery of the ancient stones, which created a fascinating atmosphere. During our visits to Dublin and Cork, I enjoyed exploring their lively streets, historical landmarks, and friendly local culture.</p>
       <div class="gallery">
-        <img src="images/ire1.jpg" alt="School group in front of an Irish castle">
-        <img src="images/ire2.jpg" alt="Stonehenge">
-        <img src="images/ire3.jpg" alt="Shop front in Ireland">
-        <img src="images/ire4.jpg" alt="Sunset from the ferry">
+        <img src="ire1.jpg" alt="School group in front of an Irish castle">
+        <img src="ire2.jpg" alt="Stonehenge">
+        <img src="ire3.jpg" alt="Shop front in Ireland">
+        <img src="ire4.jpg" alt="Sunset from the ferry">
       </div>
     </div>
   </section>
@@ -204,10 +207,10 @@
       <h2>Civic engagement</h2>
       <div class="row">
         <div class="gallery" style="grid-template-columns:1fr 1fr">
-          <img src="images/art1.jpg" alt="Painting workshop">
-          <img src="images/art2.jpg" alt="Drawing with markers">
-          <img src="images/art3.jpg" alt="Painting at an easel">
-          <img src="images/art4.jpg" alt="Colourful drawing">
+          <img src="art1.jpg" alt="Painting workshop">
+          <img src="art2.jpg" alt="Drawing with markers">
+          <img src="art3.jpg" alt="Painting at an easel">
+          <img src="art4.jpg" alt="Colourful drawing">
         </div>
         <div>
           <h3>Volunteering – Art therapy workshops</h3>
@@ -222,7 +225,7 @@
         </div>
       </div>
       <div class="row">
-        <img src="images/cleanup.jpg" alt="Mountain cleanup day">
+        <img src="cleanup.jpg" alt="Mountain cleanup day">
         <div>
           <h3>Mountain cleanup day, La Mongie</h3>
           <p>I took part in Montagne Propre, a day dedicated to cleaning up the mountain near my local ski station, La Mongie.</p>
@@ -239,14 +242,14 @@
 
   <!-- ===== SPORT ===== -->
   <section id="sports" style="padding-top:0">
-    <img src="images/sporthero.jpg" alt="Sports &amp; others" style="width:100%;border-radius:0;margin-bottom:3rem">
+    <img src="sporthero.jpg" alt="Sports &amp; others" style="width:100%;border-radius:0;margin-bottom:3rem">
     <div class="wrap">
       <div class="row">
         <div class="gallery" style="grid-template-columns:1fr 1fr">
-          <img src="images/ski1.jpg" alt="Lili with her skis">
-          <img src="images/ski2.jpg" alt="Ski touring in the Pyrenees">
-          <img src="images/ski3.jpg" alt="Mountain terrace">
-          <img src="images/ski4.jpg" alt="Skiers on the slopes">
+          <img src="ski1.jpg" alt="Lili with her skis">
+          <img src="ski2.jpg" alt="Ski touring in the Pyrenees">
+          <img src="ski3.jpg" alt="Mountain terrace">
+          <img src="ski4.jpg" alt="Skiers on the slopes">
         </div>
         <div>
           <h3>Ski &amp; trail</h3>
@@ -267,7 +270,7 @@
       <h2>CV</h2>
       <div class="cv">
         <aside>
-          <img src="images/lili1.jpg" alt="Lili Hournarette">
+          <img src="lili1.jpg" alt="Lili Hournarette">
           <h4 style="text-align:center;color:#b3261e">HOURNARETTE Lili</h4>
           <p style="text-align:center" class="muted">Engineering student</p>
           <h3>Contact</h3>
