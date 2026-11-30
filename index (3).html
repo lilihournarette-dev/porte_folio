@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- La partie <head> contient des infos pour le navigateur : titre de l'onglet, polices, styles -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lili Hournarette – Engineering student portfolio</title>
+  <meta name="description" content="Portfolio of Lili Hournarette, engineering student in Fluid Mechanics, Energy and Environment at ENSEEIHT (Toulouse).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Prata&family=Questrial&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Le CSS : il décrit l'apparence (couleurs, tailles, positions) ===== */
+    :root {
+      /* Les 3 polices du site : change le nom ici pour changer partout */
+      --font-titre:"Prata", serif; --font-texte:"Questrial", Arial, sans-serif; --font-gras:"Open Sans", Arial, sans-serif;
+      --navy:#385c85; --ink:#1d1d1f; --grey:#f1f1f1; --line:#c9c9c9; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:var(--font-texte); color:var(--ink); line-height:1.65; background:#fff; }
+    img { max-width:100%; display:block; border-radius:4px; }
+    a { color:var(--navy); }
+
+    /* Barre de navigation fixée en haut */
+    nav { position:sticky; top:0; z-index:10; background:rgba(59,90,134,.95); display:flex; flex-wrap:wrap; justify-content:center; gap:.4rem; padding:.6rem; }
+    nav a { color:#fff; text-decoration:none; font-size:.85rem; padding:.3rem .7rem; border:1px solid rgba(255,255,255,.4); border-radius:3px; }
+    nav a:hover { background:#fff; color:var(--navy); }
+
+    /* En-tête avec la photo des montagnes */
+    header { position:relative; height:340px; background:url("hero.jpg") center/cover; display:flex; align-items:center; justify-content:center; }
+    header h1 { font-family:var(--font-titre); font-weight:400; font-size:clamp(2.6rem,7vw,5rem); margin:0; color:#111; text-shadow:0 1px 12px rgba(255,255,255,.6); }
+
+    section { padding:4rem 1.5rem; }
+    section:nth-of-type(odd) { background:var(--grey); }
+    .wrap { max-width:1080px; margin:0 auto; }
+    h2 { font-family:var(--font-texte); font-weight:400; font-size:2.6rem; text-transform:uppercase; margin:0 0 1rem; border-bottom:1px solid var(--line); padding-bottom:.6rem; }
+    h3 { font-family:var(--font-gras); text-transform:uppercase; font-size:1.05rem; letter-spacing:.03em; margin:2.2rem 0 .8rem; }
+    h4 { font-family:var(--font-gras); margin:.2rem 0; font-size:1rem; }
+    .muted { color:#666; font-size:.9rem; }
+
+    /* Grilles : mettent texte et images côte à côte, et les empilent sur téléphone */
+    .row { display:grid; grid-template-columns:1fr 1.6fr; gap:2rem; align-items:center; margin:2rem 0; }
+    .row.reverse { grid-template-columns:1.6fr 1fr; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:.8rem; margin-top:1.2rem; }
+    .gallery img { height:220px; width:100%; object-fit:cover; }
+    .stack { display:grid; gap:1rem; }
+    @media (max-width:760px) { .row, .row.reverse { grid-template-columns:1fr; } }
+
+    .buttons { display:flex; gap:1rem; justify-content:center; margin-top:1.5rem; }
+    .btn { font-family:var(--font-gras); background:var(--navy); color:#fff; font-weight:700; text-transform:uppercase; text-decoration:none; padding:.5rem 1.6rem; border-radius:999px; }
+    .btn:hover { opacity:.85; }
+    .logo { background:#fff; padding:1rem; }
+    .quote { font-style:italic; font-size:1.1rem; margin-top:2rem; }
+
+    /* CV */
+    .cv { display:grid; grid-template-columns:260px 1fr; gap:2.5rem; background:#fff; padding:2rem; border-radius:6px; }
+    .cv aside { background:#eceeef; padding:1.5rem; border-radius:6px; }
+    .cv aside img { width:150px; height:150px; object-fit:cover; border-radius:50%; margin:0 auto 1rem; }
+    .cv h3 { color:#b3261e; letter-spacing:.2em; font-size:.95rem; }
+    .cv .item { margin-bottom:1rem; }
+    .cv .item div { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; }
+    @media (max-width:760px) { .cv { grid-template-columns:1fr; } }
+
+    footer { text-align:center; padding:2rem; font-size:.85rem; color:#666; }
+  </style>
+</head>
+<body>
+  <!-- La partie <body> contient tout ce qu'on voit sur la page -->
+
+  <nav>
+    <a href="#about">Engineering student</a>
+    <a href="#course">Engineering course</a>
+    <a href="#career">Career development</a>
+    <a href="#n7">N7 Consulting</a>
+    <a href="#mobility">International mobility</a>
+    <a href="#civic">Civic engagement</a>
+    <a href="#sports">Sport &amp; other activities</a>
+    <a href="#cv">CV</a>
+  </nav>
+
+  <header>
+    <h1>Lili Hournarette</h1>
+  </header>
+
+  <!-- ===== ACCUEIL ===== -->
+  <section id="about">
+    <div class="wrap">
+      <div class="row">
+        <div class="stack">
+          <img src="lili1.jpg" alt="Portrait of Lili Hournarette">
+          <img src="lili2.jpg" alt="Lili working at her desk">
+        </div>
+        <div>
+          <p>I am Lili. After obtaining a degree in Physics at the University of Toulouse Paul Sabatier, I am now studying in the Fluid Mechanics department at ENSEEIHT, an engineering school located in Toulouse. As I have always been passionate about physics and new technologies, I chose ENSEEIHT for the excellence of the program, with the aim of working in the energy engineering sector.</p>
+          <div class="buttons">
+            <a class="btn" href="https://www.linkedin.com/in/lili-hournarette-a71a65310" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="#cv">CV</a>
+          </div>
+        </div>
+      </div>
+      <h3>Discover my profile</h3>
+      <video src="profil.mp4" controls playsinline preload="metadata" poster="profil-apercu.jpg" style="width:100%;border-radius:4px;background:#000"></video>
+      <p class="quote">The purpose of this portfolio is to present my background, skills, and thought process in developing my engineering project. It allows me to highlight my experiences, motivations, and the coherence of my professional goals.</p>
+    </div>
+  </section>
+
+  <!-- ===== PARCOURS ===== -->
+  <section id="course">
+    <div class="wrap">
+      <h2>Engineering course</h2>
+      <h3>ENSEEIHT</h3>
+      <img class="logo" src="enseeiht.jpg" alt="INP ENSEEIHT logo" style="max-width:560px;margin:0 auto">
+      <p>The MF2E program (Fluid Mechanics, Energy and Environment) at ENSEEIHT provides in the first semester solid foundations in fluid mechanics, thermodynamics, heat transfers, elasticity, and applied probabilities. It emphasizes modeling and simulation of energetic and environmental systems, preparing engineers who can find sustainable solutions for the energy transition.</p>
+      <p>As I am currently in my first year, this overview will evolve as I progress through the program and choose specializations next year.</p>
+
+      <div class="row reverse">
+        <div>
+          <h3>Paul Sabatier University</h3>
+          <p>Before joining ENSEEIHT I completed a Bachelor's degree in Physics, which provided me with strong knowledge in fundamental physics. I was particularly interested in quantum mechanics, relativity, and statistical physics. Being located close to laboratories like Laplace and Fermi allowed me to regularly discuss physics questions with my professors and observe how researchers conduct their experiments, which deepened my understanding and accentuated my interest in hands-on scientific work.</p>
+        </div>
+        <img class="logo" src="ups.jpg" alt="Université Toulouse III Paul Sabatier logo">
+      </div>
+
+      <h2 style="margin-top:3rem">Projects</h2>
+      <h3>Quantum mechanics</h3>
+      <div class="row reverse">
+        <div>
+          <p>During my third year of undergraduate degree in physics, I was particularly involved in a four-month research project in quantum mechanics. I carried out this project in pairs; we focused our work on the different methods for solving the Schrödinger equation. This work allowed me on the one hand to apply theoretical concepts studied in class, and on the other to explore ongoing research at the FERMI Laboratory in Toulouse, particularly on the Quantum Monte Carlo (QMC) method.</p>
+          <p>The project consisted of a first part on standard methods, which provide accurate results in simple cases such as the harmonic oscillator, and a second part dedicated to approximation techniques for more complex systems (such as three-body problems), including the variational method, DFT, and perturbation theory. As part of this second section, we had the opportunity to analyze the work of the THEO research group at the FERMI Laboratory in Toulouse, focused on Quantum Monte Carlo methods.</p>
+        </div>
+        <div class="gallery" style="grid-template-columns:1fr 1fr">
+          <img src="fermi.jpg" alt="FERMI laboratory logo" style="object-fit:contain;background:#fff">
+          <img src="lab.jpg" alt="Laboratory equipment">
+          <img src="hydrogen.jpg" alt="Hydrogen wave functions">
+          <img src="blackboard.jpg" alt="Lili solving equations on a blackboard">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CARRIÈRE ===== -->
+  <section id="career">
+    <div class="wrap">
+      <h2>Career</h2>
+      <h3>Internships</h3>
+      <div class="row">
+        <img class="logo" src="atesyn.jpg" alt="ATESYN logo">
+        <p>During an internship at this environmental engineering company based in Ariège, I had the opportunity to follow ongoing projects on fish passes, land redevelopment projects following the installation of electrical pylons, and to visit a methanization plant, which produces gas from the decomposition of organic waste. This first contact with the professional world allowed me to observe the importance of teamwork, which is essential for the successful completion of projects.</p>
+      </div>
+      <div class="row">
+        <img src="archi.jpg" alt="Architecture drawings and material samples">
+        <p>During my internship with an independent architect, I had the opportunity to see how architects collaborate with engineers on projects. This experience helped me understand the importance of interdisciplinary teamwork, which is essential for a future engineer. It also allowed me to realize that architecture was not the career path I wanted to pursue.</p>
+      </div>
+      <p>Since the beginning of the school year, I have taken part in several events organized by the school to find my first-year internship. This internship, lasting at least six weeks, is an opportunity to discover certain aspects of the engineering sector and to deepen my knowledge of the professional environment. Considering becoming an engineer in the energy sector, I am looking for an experience that will allow me to discover how a company works and its organization.</p>
+      <p>I have in particular taken part in meetings with former students, especially during events organized by the N7 junior enterprise, to discuss my career plan and obtain internship offers. I submitted my CV and got LinkedIn contacts from human resources professionals. The entrepreneurship day organized by the school is also an important event that will contribute to my internship search.</p>
+      <p>However, according to my discussions with second-year students, it is difficult to find a first-year internship, as most companies are looking for interns for more than three months. I have therefore already applied for a humanitarian internship in Chile. This application would highlight my experience in the associative field. However, this internship did not cover the fundamental aspects of a company's organization or the discovery of the professional environment, which could have been an obstacle for my second-year internship search. That is why I decided to continue my search for another internship, to do one as well after this trip. I plan to contact, on LinkedIn, professionals working in the field of fluid mechanics, plasmas, and energy, as I wish to carry out my next internship in this sector.</p>
+
+      <h3>Summer jobs</h3>
+      <div class="row">
+        <img src="tantejeane.jpg" alt="Tante Jeane restaurant in Hossegor">
+        <div>
+          <h4>Waitress – Tante Jeane, Hossegor</h4>
+          <p class="muted">Summer 2025</p>
+          <p>This experience allowed me to develop several valuable skills: strong customer service and communication skills, the ability to work efficiently under pressure in a fast-paced environment, and teamwork and collaboration with colleagues.</p>
+        </div>
+      </div>
+      <div class="row">
+        <img src="chalet.jpg" alt="Le Chalet des Pisteurs in La Mongie">
+        <div>
+          <h4>Community manager – Le Chalet des Pisteurs, La Mongie</h4>
+          <p>I managed its website and online promotion. This experience helped me develop digital communication and marketing skills, creativity in content creation and visual design, and organizational skills and autonomy in managing online campaigns.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== N7 CONSULTING ===== -->
+  <section id="n7">
+    <div class="wrap">
+      <h2>N7 Consulting</h2>
+      <div class="row">
+        <img class="logo" src="n7-logo.png" alt="N7 Consulting logo" style="max-width:260px;margin:0 auto">
+        <div>
+          <h3 style="margin-top:0">Secretary General · Board member · Mandate 49</h3>
+          <p>N7 Consulting is the Junior-Enterprise of ENSEEIHT: a student-run consulting firm that carries out engineering projects for companies, delivered by ENSEEIHT students. As Secretary General, I sit on the board and help run the association like a real company.</p>
+        </div>
+      </div>
+      <p><strong>Governance and administration.</strong> I organise board meetings and general assemblies, write the minutes, keep the association's official records up to date and handle the administrative procedures with the prefecture. This makes me the guardian of the association's legal compliance and of the continuity of its decisions.</p>
+      <p><strong>Technical consultants.</strong> I follow the students who carry out our missions on the technical side: recruitment, paperwork and follow-up throughout each project, so that clients receive quality work and consultants are supported.</p>
+      <p><strong>Alumni and network.</strong> I manage relations with former members of the Junior-Enterprise, keeping them involved through events and sharing their experience with current members. These relationships bring advice, visibility and new opportunities to the association.</p>
+      <p><strong>Management and training.</strong> As a board member I take part in the team's strategic decisions, train new members of the Human Resources team and represent N7 Consulting at the congresses of the French Confederation of Junior-Enterprises (CNJE).</p>
+      <img src="n7-equipe.jpg" alt="The N7 Consulting team in Toulouse, mandate 49" style="margin-top:1.5rem">
+      <p class="muted" style="text-align:center">The N7 Consulting team, mandate 49 – Toulouse</p>
+    </div>
+  </section>
+
+  <!-- ===== MOBILITÉ ===== -->
+  <section id="mobility">
+    <div class="wrap">
+      <h2>International mobility</h2>
+      <div class="row reverse">
+        <div>
+          <h3>Volunteer trip – Chile · 2026</h3>
+          <p>As part of my international experience, I plan to take part in a solidarity trip to Chile at the end of this year with a group of nine ENSEEIHT students. We are currently looking for an association to work with, and it will probably be in a small village at a local school. We hope to organize art workshops, painting activities, and maybe help with homework.</p>
+        </div>
+        <img src="chile.jpg" alt="Mountains and lake in Chile">
+      </div>
+      <div class="row">
+        <img src="uppsala.jpg" alt="Uppsala University building">
+        <div>
+          <h3>Uppsala University, Sweden · 2027</h3>
+          <p>As part of the ENSEEIHT engineering program, we are also required to complete a six-month university exchange. I intend to undertake this exchange during semester 8 and would like to go to Uppsala University in Sweden, as there is an agreement with ENSEEIHT. The course on quantum mechanics is the one that interests me the most at this university. I already studied this subject during my physics degree, and it quickly became one of my favorites; the classes I took last year really sparked my curiosity. However, this is not my only option, since a similar quantum mechanics course is also offered at one of our partner universities in Norway.</p>
+        </div>
+      </div>
+      <h3>European section exchange trip – Ireland · 2022</h3>
+      <p>As part of the European section of my high school, I took part in a one-week exchange trip to Ireland and the United Kingdom, staying with an Irish host family to discover new cultures and improve my English. This unforgettable experience allowed me to meet new people and broaden my view of Europe. At Stonehenge, I was impressed by the size and mystery of the ancient stones, which created a fascinating atmosphere. During our visits to Dublin and Cork, I enjoyed exploring their lively streets, historical landmarks, and friendly local culture.</p>
+      <div class="gallery">
+        <img src="ire1.jpg" alt="School group in front of an Irish castle">
+        <img src="ire2.jpg" alt="Stonehenge">
+        <img src="ire3.jpg" alt="Shop front in Ireland">
+        <img src="ire4.jpg" alt="Sunset from the ferry">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ENGAGEMENT ===== -->
+  <section id="civic">
+    <div class="wrap">
+      <h2>Civic engagement</h2>
+      <div class="row">
+        <div class="gallery" style="grid-template-columns:1fr 1fr">
+          <img src="art1.jpg" alt="Painting workshop">
+          <img src="art2.jpg" alt="Drawing with markers">
+          <img src="art3.jpg" alt="Painting at an easel">
+          <img src="art4.jpg" alt="Colourful drawing">
+        </div>
+        <div>
+          <h3>Volunteering – Art therapy workshops</h3>
+          <p>I volunteered at art therapy workshops for people with disabilities at the Foyer Las Néous in Lourdes during my three years of high school. This experience taught me empathy, patience, and active listening. I was involved in:</p>
+          <ul>
+            <li>Setting up and taking down the art materials.</li>
+            <li>Assisting participants with the use of the equipment.</li>
+            <li>Encouraging creativity and self-expression during the sessions.</li>
+            <li>Supporting participants emotionally and helping create a positive environment.</li>
+            <li>Collaborating with the staff to ensure the workshops ran smoothly.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row">
+        <img src="cleanup.jpg" alt="Mountain cleanup day">
+        <div>
+          <h3>Mountain cleanup day, La Mongie</h3>
+          <p>I took part in Montagne Propre, a day dedicated to cleaning up the mountain near my local ski station, La Mongie.</p>
+          <ul>
+            <li>Collected trash left on the slopes and trails</li>
+            <li>Worked with volunteers to protect the local environment</li>
+            <li>A moment of sharing with friends around an ecological and ethical cause</li>
+            <li>Helped raise awareness about keeping our mountains clean</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPORT ===== -->
+  <section id="sports" style="padding-top:0">
+    <img src="sporthero.jpg" alt="Sports &amp; others" style="width:100%;border-radius:0;margin-bottom:3rem">
+    <div class="wrap">
+      <div class="row">
+        <div class="gallery" style="grid-template-columns:1fr 1fr">
+          <img src="ski1.jpg" alt="Lili with her skis">
+          <img src="ski2.jpg" alt="Ski touring in the Pyrenees">
+          <img src="ski3.jpg" alt="Mountain terrace">
+          <img src="ski4.jpg" alt="Skiers on the slopes">
+        </div>
+        <div>
+          <h3>Ski &amp; trail</h3>
+          <p>I've been skiing since the age of four, inspired by my family's love of the mountains. Although it wasn't my initial choice, my attachment to this sport has grown over the years. I continued to practice the sport throughout my schooling, except for preparatory classes, taking part in a minimum of three training sessions a week.</p>
+        </div>
+      </div>
+      <p>Practising this sport assiduously has developed my soft skills. An essential quality is resilience in the face of failure and falls. Resilience came into its own when I was injured in training. Rather than a setback, it was an opportunity to learn how to bounce back and taught me perseverance in the face of obstacles. What's more, my motivation, which is essential during icy mornings or rainy training sessions, has been strengthened.</p>
+      <p>Even in an individual sport, my sense of teamwork has developed thanks to the collaboration with my team-mates and our coaches. We also practised avalanche rescue. Without danger, the aim was to find our comrades under the snow in a limited time. This required a great deal of cohesion and coordination.</p>
+      <p>What's more, the opportunity to give ski lessons has honed my teaching and communication skills. It has highlighted my ability to deal with stress in tricky situations, particularly when supervising clients who are anxious about picking up speed. As the person in charge of other skiers, I've also had to make decisions quickly, particularly when injuries have occurred. Teaching downhill skiing involves being responsible for the safety of each student.</p>
+      <p>Responsibility in skiing also means instilling environmental awareness and protecting the fragile mountain ecosystem. So, as well as being a passion, skiing has enriched my career with essential soft skills for my personal and professional life.</p>
+      <p>Just like in winter when I ski a lot, I also spend most of my summer in the mountains. I grew up at the foot of the Pic du Midi, so being outdoors has always been part of my life. When the snow is gone, I trade my skis for running shoes and go trail running in the mountains.</p>
+    </div>
+  </section>
+
+  <!-- ===== CV ===== -->
+  <section id="cv">
+    <div class="wrap">
+      <h2>CV</h2>
+      <!-- Le CV est un fichier PDF posé dans le dépôt, à côté de index.html -->
+      <div class="buttons" style="margin:0 0 1.5rem">
+        <a class="btn" href="CV_Lili_Hournarette.pdf" target="_blank" rel="noopener">Open / download CV</a>
+      </div>
+      <object data="CV_Lili_Hournarette.pdf" type="application/pdf" style="width:100%;height:1150px;border:1px solid var(--line);border-radius:6px">
+        <p>Your browser cannot display the PDF here. <a href="CV_Lili_Hournarette.pdf">Download the CV</a>.</p>
+      </object>
+    </div>
+  </section>
+
+  <footer>© Lili Hournarette · Portfolio</footer>
+</body>
+</html>
